@@ -1,0 +1,27 @@
+{
+  "name": "@agentic-crew/channel-web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Web Channel - Next.js chat interface for AG-UI",
+  "scripts": {
+    "dev": "next dev --port 3000",
+    "build": "next build",
+    "start": "next start",
+    "clean": "rm -rf .next",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@agentic-crew/ag-ui-helpers": "*",
+    "@agentic-crew/types": "*",
+    "next": "^14.0.4",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/react": "^18.2.45",
+    "@types/react-dom": "^18.2.17",
+    "typescript": "^5.3.3"
+  }
+}
+

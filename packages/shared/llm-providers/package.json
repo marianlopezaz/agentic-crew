@@ -1,0 +1,42 @@
+{
+  "name": "@agentic-crew/llm-providers",
+  "version": "0.1.0",
+  "private": true,
+  "description": "LLM provider abstractions for OpenAI, Anthropic, Gemini",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./openai": {
+      "types": "./dist/openai.d.ts",
+      "import": "./dist/openai.js"
+    },
+    "./factory": {
+      "types": "./dist/factory.d.ts",
+      "import": "./dist/factory.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@agentic-crew/types": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.3"
+  },
+  "peerDependencies": {
+    "openai": "^4.0.0"
+  },
+  "optionalDependencies": {
+    "openai": "^4.0.0"
+  }
+}
+

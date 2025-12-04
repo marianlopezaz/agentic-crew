@@ -1,0 +1,29 @@
+{
+  "name": "agentic-crew",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Modular architecture for AI conversational agents",
+  "workspaces": [
+    "packages/shared/*",
+    "packages/channels/*",
+    "packages/agents/*",
+    "packages/registry/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n registry,coordinator,web -c yellow,blue,green \"yarn dev:registry\" \"yarn dev:coordinator\" \"yarn dev:web\"",
+    "dev:coordinator": "yarn workspace @agentic-crew/coordinator dev",
+    "dev:web": "yarn workspace @agentic-crew/channel-web dev",
+    "dev:registry": "yarn workspace @agentic-crew/agent-registry dev",
+    "build": "yarn workspaces run build",
+    "clean": "yarn workspaces run clean",
+    "typecheck": "yarn workspaces run typecheck"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+
